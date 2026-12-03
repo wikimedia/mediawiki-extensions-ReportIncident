@@ -248,7 +248,7 @@ describe( 'Main Component Test Suite', () => {
 		// Expect that the behaviour is reset via $reset
 		expect( store.inputBehavior ).toStrictEqual( '' );
 		// Expect that mw.util.isIPAddress was called with the correct name
-		expect( isIPAddress ).toBeCalledWith( '1.2.3.4' );
+		expect( isIPAddress ).toHaveBeenCalledWith( '1.2.3.4' );
 
 		expect( logEvent ).toHaveBeenCalledTimes( 2 );
 		expect( logEvent ).toHaveBeenCalledWith( 'view', { source: 'form', subType: 'report' } );
@@ -287,7 +287,7 @@ describe( 'Main Component Test Suite', () => {
 		await expectApiGetParameters( apiGet, 'testuser' );
 		expect( store.inputReportedUserDisabled ).toBe( true );
 		// Expect that mw.util.isIPAddress was called with the correct name
-		expect( isIPAddress ).toBeCalledWith( 'testuser' );
+		expect( isIPAddress ).toHaveBeenCalledWith( 'testuser' );
 
 		expect( logEvent ).toHaveBeenCalledTimes( 2 );
 		expect( logEvent ).toHaveBeenCalledWith( 'view', { source: 'form', subType: 'report' } );
@@ -322,7 +322,7 @@ describe( 'Main Component Test Suite', () => {
 		await expectApiGetParameters( apiGet, 'testuser' );
 		expect( store.inputReportedUserDisabled ).toBe( false );
 		// Expect that mw.util.isIPAddress was called with the correct name
-		expect( isIPAddress ).toBeCalledWith( 'testuser' );
+		expect( isIPAddress ).toHaveBeenCalledWith( 'testuser' );
 
 		expect( logEvent ).toHaveBeenCalledTimes( 2 );
 		expect( logEvent ).toHaveBeenCalledWith( 'view', { source: 'form', subType: 'report' } );
@@ -362,7 +362,7 @@ describe( 'Main Component Test Suite', () => {
 		// Expect that the allusers API was called.
 		expectApiGetParameters( apiGet, 'testuser' );
 		// Expect that mw.util.isIPAddress was called with the correct name
-		expect( isIPAddress ).toBeCalledWith( 'testuser' );
+		expect( isIPAddress ).toHaveBeenCalledWith( 'testuser' );
 
 		expect( logEvent ).toHaveBeenCalledTimes( 2 );
 		expect( logEvent ).toHaveBeenCalledWith( 'view', { source: 'form', subType: 'report' } );
@@ -404,7 +404,7 @@ describe( 'Main Component Test Suite', () => {
 		// Expect that the allusers API was called.
 		expectApiGetParameters( apiGet, 'testuser' );
 		// Expect that mw.util.isIPAddress was called with the correct name
-		expect( isIPAddress ).toBeCalledWith( 'testuser' );
+		expect( isIPAddress ).toHaveBeenCalledWith( 'testuser' );
 
 		expect( logEvent ).toHaveBeenCalledTimes( 2 );
 		expect( logEvent ).toHaveBeenCalledWith( 'view', { source: 'form', subType: 'report' } );

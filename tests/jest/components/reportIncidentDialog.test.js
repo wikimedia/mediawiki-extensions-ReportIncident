@@ -525,8 +525,8 @@ describe( 'Report Incident Dialog', () => {
 						wrapper.find( '.ext-reportincident-dialog__form-error-text' ).exists()
 					).toBe( false );
 
-					if ( store.incidentType === Constants.typeOfIncident.immediateThreatPhysicalHarm ) {
-						expect( logEvent ).toHaveBeenCalledWith( 'click', {
+					const expectedEvent = store.incidentType === Constants.typeOfIncident.immediateThreatPhysicalHarm ?
+						{
 							subType: 'submit_report',
 							source: 'submit_report',
 							context: JSON.stringify( {
@@ -535,14 +535,13 @@ describe( 'Report Incident Dialog', () => {
 								// eslint-disable-next-line camelcase
 								reported_user: store.inputReportedUser
 							} )
-						} );
-					} else {
-						expect( logEvent ).toHaveBeenCalledWith( 'click', {
+						} :
+						{
 							context: store.inputBehavior,
 							source: 'describe_unacceptable_behavior',
 							subType: 'continue'
-						} );
-					}
+						};
+					expect( logEvent ).toHaveBeenCalledWith( 'click', expectedEvent );
 				} );
 			}
 		} );
@@ -637,8 +636,8 @@ describe( 'Report Incident Dialog', () => {
 
 				expect( logEvent ).toHaveBeenCalledTimes( 1 );
 
-				if ( store.incidentType === Constants.typeOfIncident.immediateThreatPhysicalHarm ) {
-					expect( logEvent ).toHaveBeenCalledWith( 'click', {
+				const expectedEvent = store.incidentType === Constants.typeOfIncident.immediateThreatPhysicalHarm ?
+					{
 						subType: 'submit_report',
 						source: 'submit_report',
 						context: JSON.stringify( {
@@ -647,14 +646,13 @@ describe( 'Report Incident Dialog', () => {
 							// eslint-disable-next-line camelcase
 							reported_user: store.inputReportedUser
 						} )
-					} );
-				} else {
-					expect( logEvent ).toHaveBeenCalledWith( 'click', {
+					} :
+					{
 						context: store.inputBehavior,
 						source: 'describe_unacceptable_behavior',
 						subType: 'continue'
-					} );
-				}
+					};
+				expect( logEvent ).toHaveBeenCalledWith( 'click', expectedEvent );
 			} );
 		}
 	} );

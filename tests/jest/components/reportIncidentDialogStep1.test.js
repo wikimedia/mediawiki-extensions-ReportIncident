@@ -87,7 +87,7 @@ describe( 'Report Incident Dialog Step 1', () => {
 		expect( wrapper.vm.physicalHarmTypeStatus ).toBe( 'default' );
 	} );
 
-	it( 'sets the physical harm type status to default if show validation error is set, and physical harm subtype is selected', async () => {
+	it( 'sets the physical harm type status to default if show validation error is set, and physical harm type and subtype are selected', async () => {
 		const wrapper = renderComponent();
 		const store = useFormStore();
 		const { incidentType, showValidationError, physicalHarmType } = storeToRefs( store );

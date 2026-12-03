@@ -1,4 +1,3 @@
-/* eslint-disable no-undef */
 const { config } = require( '@vue/test-utils' );
 const mockMediaWiki = require( '@wikimedia/mw-node-qunit/src/mockMediaWiki.js' );
 
