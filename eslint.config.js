@@ -14,7 +14,12 @@ module.exports = defineConfig( [
 	globalIgnores( [
 		// Build
 		'coverage/',
-		'vendor/'
+		'vendor/',
+
+		// Language files written automatically by TranslateWiki
+		'**/i18n/**/*.json',
+		'!**/i18n/**/en.json',
+		'!**/i18n/**/qqq.json'
 	] ),
 
 	// Code which runs in MediaWiki, Gruntfile.js, etc.
