@@ -1,0 +1,27 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"reportincident-desc": "Estension Sistema de segnałasion de insidenti.",
+	"reportincident-report-btn-label": "Segnała",
+	"reportincident-dialog-close-btn": "Sara",
+	"reportincident-dialog-back-btn": "Indrio",
+	"reportincident-dialog-optional-label": "(facołtativo)",
+	"reportincident-dialog-violator-placeholder-text": "Chi che {{GENDER:|te}} sì drio segnałar?",
+	"reportincident-dialog-harassment-type-sexual-harassment": "Mołestie sesuałi",
+	"reportincident-dialog-harassment-type-something-else": "Calcos’altro",
+	"reportincident-dialog-something-else-input-placeholder": "Spesìfega i conportamenti che no i xe ełencà qua sora.",
+	"reportincident-dialog-harassment-empty": "{{GENDER:|Te}} ghe da sełesionar almanco un conportamento.",
+	"reportincident-dialog-something-else-empty": "Fornisi na descrision curta del conportamento.",
+	"reportincident-dialog-server-error": "Despiaze, el nostro server el par no respóndar. Reprova a inviar.",
+	"reportincident-dialog-generic-error": "Ła {{GENDER:|to}} richiesta no ła se ga podesto inviar par via de un eror. Reprova a inviarła.",
+	"right-reportincident": "Segnała un insidente",
+	"action-reportincident": "segnałar un insidente",
+	"reportincident-emaildialog-title": "Ghe vołe un indiriso e-mail verifegà",
+	"reportincident-emaildialog-close-button": "Anuła",
+	"reportincident-emaildialog-content": "Ne serve el {{GENDER:|to}} indiriso e-mail verifegà par darti ajornamenti su ła segnałasion o contatarte se serve. Zonta o verìfega el {{GENDER:|to}} indiriso e-mail da łe inpostasion del {{GENDER:|to}} conto prima de inviar na segnałasion.",
+	"reportincident-emaildialog-primary": "Va a łe inpostasion",
+	"reportincident-confirmedemail-required": "Ghe vołe un indiriso e-mail confermà par inviar na segnałasion de insidente."
+}
