@@ -1,13 +1,30 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"reportincident-desc": "واقعہ رپورٹنگ نظام توسیع۔",
 	"reportincident-report-btn-label": "رپورٹ",
 	"reportincident-dialog-close-btn": "بند کرو",
+	"reportincident-dialog-back-btn": "واپس",
 	"reportincident-dialog-submit-btn": "جمع کرواؤ",
+	"reportincident-dialog-optional-label": "(اختیاری)",
+	"reportincident-dialog-violator-placeholder-text": "کیندے بارے {{GENDER:|تساں}} رپورٹ کریندے پئے ہو؟",
+	"reportincident-dialog-harassment-type-sexual-harassment": "جنسی ہراسانی",
+	"reportincident-dialog-harassment-type-something-else": "کجھ ٻیا",
+	"reportincident-dialog-something-else-input-placeholder": "اتے درج نئیں رویے مقرر کرو۔",
+	"reportincident-dialog-harassment-empty": "{{GENDER:|تساکوں}} گھٹ توں گھٹ ہک رویہ چݨنا چاہیدا اے۔",
+	"reportincident-dialog-something-else-empty": "مہربانی کر کے رویے دی مختصر وضاحت ڈیوو۔",
+	"reportincident-dialog-server-error": "معاف کرو، لڳدے ساڈا سرور جواب نئیں ڈیندا پیا۔ مہربانی کر کے ولا جمع کرو۔",
+	"reportincident-dialog-generic-error": "{{GENDER:|تہاڈی}} درخواست غلطی پاروں جمع نئیں تھی سڳی۔ مہربانی کر کے ولا جمع کرو۔",
 	"reportincident-success-message-close": "بند کرو",
+	"right-reportincident": "واقعہ رپورٹ کرو",
+	"action-reportincident": "واقعہ رپورٹ کرݨا",
+	"reportincident-emaildialog-title": "تصدیق شدہ ای میل پتہ چاہیدا اے",
 	"reportincident-emaildialog-close-button": "منسوخ",
-	"reportincident-emaildialog-primary": "ترتیباں تے ون٘ڄو"
+	"reportincident-emaildialog-content": "ساکوں رپورٹ بارے تازہ معلومات ݙیوݨ یا ضرورت پووݨ تے پیچھا کرݨ کیتے {{GENDER:|تہاݙا}} تصدیق شدہ ای میل پتہ چاہیدا ہے۔ مہربانی کر کے رپورٹ درج کرݨ توں پہلے {{GENDER:|اپݨے}} ورتݨ آلا کھاتہ ترتیباں توں {{GENDER:|اپݨا}} ای میل پتہ شامل کرو یا تصدیق کرو۔",
+	"reportincident-emaildialog-primary": "ترتیباں تے ون٘ڄو",
+	"reportincident-confirmedemail-required": "واقعہ رپورٹ جمع کرݨ کیتے تصدیق شدہ ای میل پتہ چاہیدا اے۔"
 }
